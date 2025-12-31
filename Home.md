@@ -7,34 +7,21 @@ CoreUML is a framework-agnostic UML diagram engine for parsing, layout, and SVG 
 - [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
 - [[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)
 - [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)
-- [[Examples Gallery](https://claude.ai/chat/Examples-Gallery)](Examples-Gallery)
-- [[Framework Integration](https://claude.ai/chat/Framework-Integration)](Framework-Integration)
-- [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
+- [[React Integration](https://claude.ai/chat/React-Integration)](React-Integration)
+- [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
 
 ## 📚 Documentation Sections
 
 ### For Beginners
 - **[[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)** - Installation and first diagram
-- **[[Basic Syntax](https://claude.ai/chat/Basic-Syntax)](Basic-Syntax)** - Learn the DSL fundamentals
-- **[[Your First Diagram](https://claude.ai/chat/Your-First-Diagram)](Your-First-Diagram)** - Step-by-step tutorial
+- **[[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)** - Complete DSL reference
 
 ### For Developers
 - **[[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)** - Complete API documentation
-- **[[Advanced Features](https://claude.ai/chat/Advanced-Features)](Advanced-Features)** - Generic types, annotations, etc.
-- **[[Layout Engine](https://claude.ai/chat/Layout-Engine)](Layout-Engine)** - Understanding auto-layout
-- **[[Performance Tips](https://claude.ai/chat/Performance-Tips)](Performance-Tips)** - Optimization strategies
-
-### Integration Guides
 - **[[React Integration](https://claude.ai/chat/React-Integration)](React-Integration)** - Using CoreUML with React
-- **[[Vue Integration](https://claude.ai/chat/Vue-Integration)](Vue-Integration)** - Using CoreUML with Vue
-- **[[Node.js Integration](https://claude.ai/chat/NodeJS-Integration)](NodeJS-Integration)** - Server-side rendering
-- **[[Framework Agnostic](https://claude.ai/chat/Framework-Agnostic)](Framework-Agnostic)** - Vanilla JavaScript usage
 
-### Advanced Topics
-- **[[Association Classes](https://claude.ai/chat/Association-Classes)](Association-Classes)** - Many-to-many patterns
-- **[[Custom Styling](https://claude.ai/chat/Custom-Styling)](Custom-Styling)** - Colors, stereotypes, annotations
-- **[[Serialization](https://claude.ai/chat/Serialization)](Serialization)** - JSON import/export
-- **[[SVG Export](https://claude.ai/chat/SVG-Export)](SVG-Export)** - Rendering and customization
+### Help & Support
+- **[[FAQ](https://claude.ai/chat/FAQ)](FAQ)** - Frequently asked questions
 
 ## 📖 Resources
 
@@ -45,10 +32,10 @@ CoreUML is a framework-agnostic UML diagram engine for parsing, layout, and SVG 
 
 ## 🤝 Contributing
 
-Want to contribute? Check out:
-- [[Contributing Guide](https://claude.ai/chat/Contributing)](Contributing)
-- [[Code of Conduct](https://claude.ai/chat/Code-of-Conduct)](Code-of-Conduct)
-- [[Development Setup](https://claude.ai/chat/Development-Setup)](Development-Setup)
+Want to contribute? Visit our [[GitHub Repository](https://github.com/fom-dev/CoreUML)](https://github.com/fom-dev/CoreUML) to:
+- Report bugs via Issues
+- Suggest features via Discussions
+- Submit pull requests
 
 ## 📊 Project Stats
 
