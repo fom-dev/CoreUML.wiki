@@ -4,7 +4,7 @@ CoreUML is a framework-agnostic UML diagram engine for parsing, layout, and SVG 
 
 ## 🚀 Quick Links
 
-- [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
+- [[Getting Started](https://github.com/fom-dev/CoreUML/wiki/Getting-started)](Getting-Started)
 - [[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)
 - [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)
 - [[React Integration](https://claude.ai/chat/React-Integration)](React-Integration)
@@ -13,7 +13,7 @@ CoreUML is a framework-agnostic UML diagram engine for parsing, layout, and SVG 
 ## 📚 Documentation Sections
 
 ### For Beginners
-- **[[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)** - Installation and first diagram
+- **[[Getting Started](https://github.com/fom-dev/CoreUML/wiki/Getting-started)](Getting-Started)** - Installation and first diagram
 - **[[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)** - Complete DSL reference
 
 ### For Developers
