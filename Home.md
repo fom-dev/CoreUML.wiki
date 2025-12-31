@@ -5,23 +5,23 @@ CoreUML is a framework-agnostic UML diagram engine for parsing, layout, and SVG 
 ## 🚀 Quick Links
 
 - [[Getting Started](https://github.com/fom-dev/CoreUML/wiki/Getting-started)](Getting-Started)
-- [[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)
-- [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)
-- [[React Integration](https://claude.ai/chat/React-Integration)](React-Integration)
-- [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
+- [[DSL Syntax Guide](https://github.com/fom-dev/CoreUML/wiki/DSL-Syntax-Guide)](DSL-Syntax-Guide)
+- [[API Reference](https://github.com/fom-dev/CoreUML/wiki/API-Reference)](API-Reference)
+- [[React Integration](https://github.com/fom-dev/CoreUML/wiki/React-Integration)](React-Integration)
+- [[FAQ](https://github.com/fom-dev/CoreUML/wiki//FAQ)](FAQ)
 
 ## 📚 Documentation Sections
 
 ### For Beginners
 - **[[Getting Started](https://github.com/fom-dev/CoreUML/wiki/Getting-started)](Getting-Started)** - Installation and first diagram
-- **[[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)** - Complete DSL reference
+- **[[DSL Syntax Guide](https://github.com/fom-dev/CoreUML/wiki/DSL-Syntax-Guide)](DSL-Syntax-Guide)** - Complete DSL reference
 
 ### For Developers
-- **[[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)** - Complete API documentation
-- **[[React Integration](https://claude.ai/chat/React-Integration)](React-Integration)** - Using CoreUML with React
+- **[[API Reference](https://github.com/fom-dev/CoreUML/wiki/API-Reference)](API-Reference)** - Complete API documentation
+- **[[React Integration](https://github.com/fom-dev/CoreUML/wiki/React-Integration)](React-Integration)** - Using CoreUML with React
 
 ### Help & Support
-- **[[FAQ](https://claude.ai/chat/FAQ)](FAQ)** - Frequently asked questions
+- **[[FAQ](https://github.com/fom-dev/CoreUML/wiki/FAQ)](FAQ)** - Frequently asked questions
 
 ## 📖 Resources
 
