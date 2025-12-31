@@ -139,10 +139,10 @@ console.log(svg);
 
 ## Next Steps
 
-- **[[DSL Syntax Guide](https://claude.ai/chat/DSL-Syntax-Guide)](DSL-Syntax-Guide)** - Learn the complete DSL syntax
-- **[[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)** - Explore all available methods
-- **[[React Integration](https://claude.ai/chat/React-Integration)](React-Integration)** - Integrate with React
-- **[[FAQ](https://claude.ai/chat/FAQ)](FAQ)** - Common questions and answers
+- **[[DSL Syntax Guide](https://github.com/fom-dev/CoreUML/wiki/DSL-Syntax-Guide)](https://github.com/fom-dev/CoreUML/wiki/DSL-Syntax-Guide)** - Learn the complete DSL syntax
+- **[[API Reference](https://github.com/fom-dev/CoreUML/wiki/API-Reference)](https://github.com/fom-dev/CoreUML/wiki/API-Reference)** - Explore all available methods
+- **[[React Integration](https://github.com/fom-dev/CoreUML/wiki/React-Integration)](https://github.com/fom-dev/CoreUML/wiki/React-Integration)** - Integrate with React
+- **[[FAQ](https://github.com/fom-dev/CoreUML/wiki/FAQ)](https://github.com/fom-dev/CoreUML/wiki/FAQ)** - Common questions and answers
 
 ## Common Issues
 
@@ -181,6 +181,6 @@ const layout = layoutDiagram(diagram, {
 
 ## Need Help?
 
-- 📝 [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
+- 📝 [[FAQ](https://github.com/fom-dev/CoreUML/wiki/FAQ)](https://github.com/fom-dev/CoreUML/wiki/FAQ)
 - 💬 [[GitHub Discussions](https://github.com/fom-dev/CoreUML/discussions)](https://github.com/fom-dev/CoreUML/discussions)
 - 🐛 [[Report an Issue](https://github.com/fom-dev/CoreUML/issues)](https://github.com/fom-dev/CoreUML/issues)
